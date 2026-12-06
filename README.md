@@ -1,6 +1,7 @@
 # Provão Paulista 2027
 
 Um site estático de estudo, em português, para aprender e praticar conteúdos do Ensino Médio em trilhas, miniaulas e sprints curtos. A experiência mantém a identidade própria e o foco em mobile.
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/provao-paulista-2027)
 
 > As aulas e questões são originais e formam um ponto de partida para estudar por série. Não são material oficial nem substituem o edital, a matriz ou as orientações da edição 2027.
 
