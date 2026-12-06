@@ -20,14 +20,6 @@ Um site estático de estudo, em português, para aprender e praticar conteúdos 
 - SEO inicial completo: canonical, Open Graph, Twitter Card, JSON-LD, favicon, `robots.txt` e `sitemap.xml`.
 - Publicação automática da pasta `public/` no GitHub Pages.
 
-## Rodar localmente
-
-```bash
-python3 -m http.server 8080 --directory public
-```
-
-Abra `http://localhost:8080`.
-
 ## Estrutura
 
 ```text
