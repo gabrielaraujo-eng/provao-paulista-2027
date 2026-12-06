@@ -1,4 +1,6 @@
 # Provão Paulista 2027
+![Banner do Provão Paulista 2027](public/assets/provao-paulista-2027-og.png)
+
 
 Um site estático de estudo, em português, para aprender e praticar conteúdos do Ensino Médio em trilhas, miniaulas e sprints curtos. A experiência mantém a identidade própria e o foco em mobile.
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/provao-paulista-2027)
