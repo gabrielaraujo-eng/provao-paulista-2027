@@ -8,7 +8,6 @@ Um site estático de estudo, em português, para aprender e praticar conteúdos 
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/provao-paulista-2027)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/provao-paulista-2027)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/provao-paulista-2027)
-![Link Checker](https://github.com/gabrielaraujo-eng/provao-paulista-2027/actions/workflows/link-checker.yml/badge.svg)
 ![Deploy Status](https://github.com/gabrielaraujo-eng/provao-paulista-2027/actions/workflows/pages.yml/badge.svg)
 
 > As aulas e questões são originais e formam um ponto de partida para estudar por série. Não são material oficial nem substituem o edital, a matriz ou as orientações da edição 2027.
